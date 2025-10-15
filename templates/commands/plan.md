@@ -2,9 +2,8 @@
 
 Analysis the user input, create an modernization plan with filename plan.md document and save it in .modernization folder
 
-1) Using the template in path .appmod-kit\templates\plan-template.md
-2) Read the project information from path .github/appmod-java/appcat/result/extracted_info.json
-3) Using the knowledge base from the path .appmod-kit\solution-mapping.json about the mapping of issue IDs and solution IDs to solve the issue.
+1) Using the template in path .appmod-kit/templates/plan-template.md
+2) Using the knowledge base from the path .appmod-kit/templates/solution-mapping.json about the mapping of issue IDs and solution IDs to solve the issue.
 
 ## Steps
 
