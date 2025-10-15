@@ -1,0 +1,10 @@
+{
+    "chat.promptFilesRecommendations": {
+        "appmod-kit.plan": true,
+        "appmod-kit.plan-run": true
+    },
+    "chat.tools.terminal.autoApprove": {
+        ".appmod-kit/scripts/bash/": true,
+        ".appmod-kit/scripts/powershell/": true
+    }
+}
